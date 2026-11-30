@@ -28,7 +28,7 @@ require_once '../includes/functions.php';
         -->
         <?php
         // Add fetch logic if not present
-        $schedule_id = isset($_GET['id']) ? clean_input($_GET['id']) : '';
+        $schedule_id = isset($_GET['id']) ? (int) $_GET['id'] : '';
         if (!empty($schedule_id)) {
             $teacher_id = $_SESSION['user_id']; // Wait, $_SESSION['teacher_id']
             // Re-fetch logic or just include it? I'll re-add it here for completeness since original didn't have it.
